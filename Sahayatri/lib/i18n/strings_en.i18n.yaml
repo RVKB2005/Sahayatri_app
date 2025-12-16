@@ -1,0 +1,645 @@
+login:
+  title: Login
+  mobile: Enter Mobile Number
+  email: E-mail address
+  password: Password
+  forgot_password: Forget Password ?
+  login_button: Login
+  signup_prompt: Don't have an account?
+  signup_cta: Sign up
+  role_prompt: Select Your role to continue
+  tourist: Tourist
+  vendor: Vendor
+  welcome_header: Welcome...
+  dept_header: Jharkhand Tourism Department
+  language: Language
+  enter_credentials: "Please enter your email and password"
+  login_error: "An error occurred during login"
+  invalid_credentials: "Invalid email or password"
+  too_many_attempts: "Too many login attempts. Please try again later"
+home:
+  welcome: Welcome to SahaYatri
+  greeting: Sahayatri
+  guest: Guest
+  explore_title: Explore Jharkhand
+  explore_subtitle: AI-powered digital tourism
+  explore_cta: Explore Now
+  current_temp: Current temp
+  aqi: AQI
+  destinations: Destinations
+  see_all: See all
+  category_nature: Nature
+  category_cultural: Cultural
+  category_adventure: Adventure
+  category_food: Food
+  category_spiritual: Spiritual
+  category_culture: Culture
+  arvr_title: "AR/VR Experience\nStep into virtual Jharkhand"
+  arvr_cta: 360° VIEW
+  upcoming_events: Upcoming Events
+  sos: SOS
+  recommended_for_you: Recommended for You
+  gallery: Gallery
+  connect_with_jharkhand: Connect with Jharkhand
+  explore_arrow: "Explore →"
+  weather: Weather
+  air_quality: Air Quality
+  no_destinations: No destinations available
+  social_instagram: Instagram
+  social_twitter: Twitter
+  social_youtube: YouTube
+  good_morning(name): "Good morning, $name! ☀️"
+  good_afternoon(name): "Good afternoon, $name! 🌤️"
+  good_evening(name): "Good evening, $name! 🌙"
+  event_sarhul: Sarhul Festival
+  event_sarhul_desc: The most popular tribal festival celebrating nature and the Sal tree.
+  event_karma: Karma Puja
+  event_karma_desc: A festival of nature and harvest, celebrating the Karma tree.
+map:
+  title: SahaYatri Map
+  search_hint: Search places...
+  error_location_denied: Could not access location
+  tooltip_current_location: Go to Current Location
+  all_destinations: All Destinations
+  load_failed: "Failed to load destinations: {error}"
+explore:
+  appbar_title: Explore Jharkhand
+  search_hint: Search destinations
+  popular: Popular Destinations
+  quick_links: Quick Links
+  quick_map: Map
+  quick_hotels: Hotels
+  quick_transport: Transport
+  quick_events: Events
+  quick_services: Services
+  quick_saved: Saved
+  categories: Categories
+  category_all: All
+  category_temples: Temples
+  category_waterfalls: Waterfalls
+  category_hills: Hills
+  category_wildlife: Wildlife
+  category_museums: Museums
+  no_results: No destinations found
+  try_different: Try a different search
+  recommended: Recommended
+  card_betla_sub: National Park known for tigers and diverse wildlife
+  card_rajrappa_sub: Ancient Shakti Peeth on the banks of Damodar River
+dashboard:
+  title: Dashboard
+  welcome_back: Welcome back
+  profile_completion: Profile Completion
+  complete_profile: Complete your profile to get better recommendations
+  edit_profile: Edit Profile
+  stats: Statistics
+  total_listings: Total Listings
+  total_sales: Total Sales
+  active_listings: Active Listings
+  pending_orders: Pending Orders
+  average_rating: Average Rating
+  active_bookings: Active Bookings
+  monthly_revenue: Monthly Revenue
+  revenue_this_month: Revenue this month
+  last_updated: Last updated
+  performance: Performance
+  view_analytics: View Analytics
+  order_completion_rate: Order Completion Rate
+  week_1: Week 1
+  week_2: Week 2
+  week_3: Week 3
+  week_4: Week 4
+  quick_actions: Quick Actions
+  add_listing: Add Listing
+  manage_bookings: Manage Bookings
+  promote_business: Promote Business
+  view_reviews: View Reviews
+  recent_activity: Recent Activity
+  recent_bookings: Recent Bookings
+  recent_reviews: Recent Reviews
+  no_recent_activity: No recent activity
+  notifications: Notifications
+  view_all: View All
+  mark_all_read: Mark All as Read
+  no_notifications: No new notifications
+emergency:
+  title: Emergency Services
+  subtitle: Get help quickly in case of emergency
+  header: Emergency Services
+  subheader: Get help quickly in case of emergency
+  call_services: Call Emergency Services
+  notify_contacts: Notify Emergency Contacts
+  contacts_header: Emergency Contacts
+  police: Police
+  medical: Medical
+  fire_department: Fire Department
+  ambulance_services: Ambulance Services
+  disaster_management: Disaster Management
+  ambulance: Ambulance
+  fire: Fire Brigade
+  hospital: Hospital
+  tourist_police: Tourist Police
+  helpline: Helpline
+  women_helpline: Women Helpline
+  child_helpline: Child Helpline
+  disaster: Disaster Management
+  emergency_contacts: Emergency Contacts
+  tourist_helpline: Tourist Helpline
+  personal_contacts: Personal Contacts
+  call_now: Call Now
+  important_note: Important Note
+  emergency_note: In case of emergency, dial 112 for immediate assistance
+  contact_picker_soon: Contact picker coming soon!
+profile:
+  title: Profile
+  edit_profile: Edit Profile
+  personal_info: Personal Information
+  full_name: Full Name
+  email: Email
+  phone: Phone
+  date_of_birth: Date of Birth
+  gender: Gender
+  nationality: Nationality
+  address: Address
+  account: Account
+  country: Country
+  joined: Joined
+  preferences: Preferences
+  language: Language
+  currency: Currency
+  notifications: Notifications
+  email_notifications: Email Notifications
+  push_notifications: Push Notifications
+  security: Security
+  change_password: Change Password
+  two_factor_auth: Two-Factor Authentication
+  privacy_settings: Privacy Settings
+  account_settings: Account Settings
+  logout: Logout
+  sign_out: Sign Out
+  delete_account: Delete Account
+  save_changes: Save Changes
+  cancel: Cancel
+  empty: No data available
+  settings_edit_profile: Edit Profile
+  settings_change_password: Change Password
+  settings_notifications: Notifications
+  settings_about: About
+  male: Male
+  female: Female
+  other: Other
+  prefer_not_to_say: Prefer not to say
+common:
+  ok: OK
+  cancel: Cancel
+  yes: Yes
+  no: No
+  save: Save
+  delete: Delete
+  edit: Edit
+  add: Add
+  search: Search
+  filter: Filter
+  sort: Sort
+  refresh: Refresh
+  loading: Loading...
+  error: Error
+  success: Success
+  warning: Warning
+  info: Information
+  close: Close
+  back: Back
+  next: Next
+  previous: Previous
+  submit: Submit
+  retry: Retry
+  skip: Skip
+  continue_action: Continue
+  finish: Finish
+  home: Home
+  settings: Settings
+  profile: Profile
+  help: Help
+  about: About
+  feedback: Feedback
+  rate_us: Rate Us
+  share: Share
+  logout: Logout
+  login: Login
+  register: Register
+  welcome: Welcome
+  goodbye: Goodbye
+  thank_you: Thank you
+  please_wait: Please wait...
+  no_internet: No internet connection
+  server_error: Server error. Please try again.
+  something_went_wrong: Something went wrong
+  try_again: Please try again
+  bottom_nav:
+    home: Home
+    map: Map
+    explore: Explore
+    dashboard: Dashboard
+    emergency: Emergency
+    profile: Profile
+    listing: Listing
+    orders: Orders
+    marketplace: Marketplace
+    chat: Chat
+
+# Additional translations for all screens
+destination:
+  about: About
+  opening_hours: Opening Hours
+  open_24_7: Open 24/7
+  entry_fee: Entry Fee
+  free_entry: Free Entry
+  adult: Adult
+  child: Child
+  foreigner: Foreigner
+  id_required: ID Required
+  id_proof_required: ID Proof Required
+  id_proof_note: Please carry a valid government ID for entry
+  location_details: Location Details
+  address: Address
+  coordinates: Coordinates
+  map: Map
+  get_directions: Get Directions
+  add_to_trip: Add to Trip
+  reviews: Reviews
+  write_review: Write a Review
+  your_rating: Your Rating
+  review_placeholder: Share your experience...
+  submit_review: Submit Review
+  update_review: Update Review
+  no_reviews: No reviews yet
+  be_first_review: Be the first to review!
+  helpful: Helpful
+  report: Report
+  edit_review: Edit your review above
+  select_rating: Please select a rating
+  review_submitted: Review submitted!
+  review_updated: Review updated!
+  open_in_maps: Open in Maps
+  you: You
+
+itinerary:
+  title: Your Itinerary Plan
+  add_activity: Add Activity
+  edit_activity: Edit Activity
+  delete_activity: Delete Activity
+  day: Day
+  morning: Morning
+  afternoon: Afternoon
+  evening: Evening
+  night: Night
+  duration: Duration
+  notes: Notes
+  save_itinerary: Save Itinerary
+  share_itinerary: Share Itinerary
+  download_pdf: Download PDF
+  add_to_calendar: Add to Calendar
+  opening_calendar: Opening Google Calendar...
+  feature_coming_soon: Feature coming soon
+  select_dates_first: Please select your travel dates first.
+  trip_added_success: Trip added to Google Calendar successfully!
+  calendar_opened_success: Google Calendar opened successfully!
+  add_manually_title: Add to Google Calendar Manually
+  add_manually_step1: "1. Open Google Calendar app or go to calendar.google.com"
+  add_manually_step2: "2. Click on \"+\" to create new event"
+  add_manually_step3: "3. Use these details:"
+  event_title: "Title: Sahayatri Trip - Jharkhand Adventure"
+  event_location: "Location: Jharkhand, India"
+  event_copied: Event details copied to clipboard!
+  pdf_saved: PDF saved and ready to share!
+  pdf_error: Could not create PDF. Please try again.
+  bookmarked_success: Itinerary bookmarked successfully!
+  add_coming_soon: Add feature coming soon
+  edit_coming_soon: Edit feature coming soon
+  adding_to_calendar: Adding activities to Google Calendar...
+  all_added_success: All itinerary activities added to Google Calendar successfully!
+  some_failed: "{count} activities could not be added. Please check Google Calendar."
+  opening_browser: Opening Google Calendar in browser...
+  calendar_error: Could not open Google Calendar. Please add events manually.
+  add_manually_warning: Please add the itinerary to Google Calendar manually.
+  jharkhand_adventure: Jharkhand Adventure
+  sahayatri_travel_plan: Sahayatri Travel Plan
+  save_as_pdf: Save as PDF
+
+stay_food:
+  title: Stay & Food
+  hotels: Hotels
+  restaurants: Restaurants
+  homestays: Homestays
+  resorts: Resorts
+  no_items: No items found
+  book_now: Book Now
+  view_details: View Details
+  price_per_night: per night
+  opening_booking: Opening booking page...
+
+marketplace:
+  title: Jharkhand Tourism Marketplace
+  handicrafts: Handicrafts
+  souvenirs: Souvenirs
+  local_products: Local Products
+  add_to_cart: Add to Cart
+  cart_coming_soon: Cart feature coming soon!
+  buy_now: Buy Now
+  price: Price
+  featured_items: Featured items
+  popular_handicrafts: Popular Handicrafts
+  view_cart: View Cart
+  search_placeholder: "Search for handicrafts, events, stay...."
+  events: Events
+  homestays: Homestays
+  casting: Casting
+  add: ADD
+  added_to_cart: "{name} added to cart!"
+
+chat:
+  title: AI Assistant
+  type_message: Type your message...
+  send: Send
+  view_fullscreen: View Full Screen & Save
+  clear_chat: Clear Chat
+  ai_thinking: AI is thinking...
+  chatbot_title: Sahayatri ChatBot
+  generated_itinerary: Generated Itinerary
+  ask_placeholder: Ask about Jharkhand tourism...
+
+bookmarks:
+  title: Bookmarked Itineraries
+  remove_bookmark: Remove bookmark?
+  remove_confirm: This itinerary will be removed from bookmarks.
+  remove: Remove
+  bookmark_removed: Bookmark removed
+  empty_title: No bookmarked itineraries yet
+  empty_subtitle: Save an itinerary from the planner or chat to see it here.
+
+dialogs:
+  exit_app: Exit App?
+  exit_confirm: Do you want to exit the app?
+  select_language: Select Language
+  confirm: Confirm
+  are_you_sure: Are you sure?
+
+weather:
+  current_temp: Current Temperature
+  feels_like: Feels like
+  humidity: Humidity
+  wind_speed: Wind Speed
+  weather_unavailable: Weather data unavailable
+
+errors:
+  load_failed: Failed to load
+  network_error: Network error
+  try_again: Please try again
+  could_not_launch: Could not launch
+  error_launching: Error launching link
+  weather_unavailable: "Weather data unavailable: {error}"
+  could_not_launch_url: "Could not launch {url}"
+  error_launching_link: "Error launching link: {error}"
+  generic_error: "Error: {error}"
+
+actions:
+  view: View
+  view_all: View All
+  see_all: See All
+  retry: Retry
+  refresh: Refresh
+  share: Share
+  save: Save
+  cancel: Cancel
+  confirm: Confirm
+  done: Done
+  apply: Apply
+  clear: Clear
+  register: Register
+  continue_btn: Continue
+  next: Next
+  previous: Previous
+  get_started: Get Started
+  close: Close
+  copy_details: Copy Details
+
+ai_planner:
+  title: AI Itinerary Planner
+  describe_trip: Describe your ideal trip
+  trip_placeholder: "E.g., I want to explore waterfalls and temples in 3 days..."
+  generate: Generate Itinerary
+  generating: Generating your perfect itinerary...
+  regenerate: Regenerate
+  save_plan: Save Plan
+  step_of: "Step {current} of {total}"
+  select_dates: Select your travel dates
+  choose_interests: Choose your interests
+  set_budget: Set your budget & review
+  select_travel_dates: Select Your Travel Dates
+  choose_when: Choose when you want to travel
+  start_date: Start Date
+  end_date: End Date
+  select_start_date: Select start date
+  select_end_date: Select end date
+  select_interests: Select Your Interests
+  select_multiple: Choose what you enjoy doing (select multiple)
+  set_your_budget: Set Your Budget
+  enter_budget: Enter your approximate budget for the trip
+  budget_inr: Budget (INR)
+  enter_your_budget: Enter your budget
+  trip_summary: Trip Summary
+  dates: Dates
+  interests: Interests
+  budget: Budget
+  add_to_calendar: Add to Calendar
+  calendar_success: Trip added to Google Calendar successfully!
+  calendar_opened: Google Calendar opened successfully!
+  select_both_dates: Please select both start and end dates.
+  select_one_interest: Please select at least one interest.
+  add_manually: Add to Google Calendar Manually
+  add_manually_desc: Please add the event manually
+  open_calendar: Open Google Calendar app or go to calendar.google.com
+  click_create: Click on "+" to create new event
+  use_details: Use these details
+  event_copied: Event details copied to clipboard!
+
+vendor:
+  registration: Vendor Registration
+  business_name: Business Name
+  business_category: Business Category
+  select_category: Select your business category
+  business_address: Business Address
+  business_phone: Business Phone
+  business_email: Business Email
+  submit_registration: Submit Registration
+  name: Name
+  phone: Phone
+  email: Email
+  category: Category
+  enter_name: Enter your full name
+  enter_phone: Enter your phone number
+  enter_email: Enter your email address
+  category_artisan: Artisan
+  category_homestay: Homestay
+  category_food: Food Provider
+  category_guide: Cultural Guide
+  business: Business
+  business_type: Business type
+  select_business_type: Select your business type
+  bank: Bank
+  account_holder_name: Account Holder Name
+  account_number: Account Number
+  ifsc_code: IFSC Code
+  upi_id: UPI ID
+  select_role: Select Your Role
+  choose_role: Choose a role to continue
+  understand_role: "Let's start by understanding what you do."
+  what_role: What role best describes you?
+
+onboarding:
+  welcome_title: Welcome to SahaYatri
+  welcome_subtitle: Your AI-powered travel companion for Jharkhand
+  explore_title: Explore Jharkhand
+  explore_subtitle: Discover hidden gems and popular destinations
+  guide_title: Find Local Guides
+  guide_subtitle: Connect with verified local guides
+  plan_title: Plan Your Trip
+  plan_subtitle: Create personalized itineraries with AI
+  get_started: Get Started
+  select_interests: Select Your Interests
+  interests_subtitle: Help us personalize your experience
+  your_interests: Your Interests
+  what_do_you_love: What do you love?
+  select_few_interests: Select a few interests to help us personalize your experience.
+  interest_nature: Nature
+  interest_culture: Culture
+  interest_adventure: Adventure
+  interest_spiritual: Spiritual
+  interest_wildlife: Wildlife
+  interest_food: Food
+  interest_history: History
+  interest_trekking: Trekking
+  find_guides: Find Expert Guides
+  connect_guides: Connect with verified local guides for a personalized experience.
+  stay_safe: Stay Safe
+  safety_features: Integrated SOS and safety features for a worry-free journey.
+  discover_culture: Discover Culture
+  immerse_heritage: Immerse yourself in the rich tribal heritage and festivals.
+
+guides:
+  title: Find Guides
+  find_guide: Find a Guide
+  search_hint: Search guides...
+  no_guides: No guides available
+  no_guides_match: No guides match your filters
+  book_now: Book Now
+  per_day: per day
+  per_hour: /hr
+  languages: Languages
+  experience: Experience
+  years: years
+  years_exp: yrs exp
+  specializations: Specializations
+  verified: Verified Guide
+  rating: Rating
+  reviews: reviews
+  contact: Contact
+  contact_guide: Contact Guide
+  view_profile: View Profile
+  filter_guides: Filter Guides
+  min_rating: Minimum Rating
+  max_price: Maximum Price per Hour
+  apply_filters: Apply Filters
+  about: About
+  certifications: Certifications
+  book_a_guide: Book a Guide
+  select_date: Select Date
+  select_time: Select Time
+  no_date_selected: No date selected
+  no_time_selected: No time selected
+  duration_hours: Duration (hours)
+  total_price: Total Price
+  confirm_booking: Confirm Booking
+  booking_confirmed: Booking Confirmed!
+  booking_success: Your booking with {name} has been confirmed!
+  confirmation_sent: You will receive a confirmation on your registered email and phone number.
+
+category_grid:
+  all_destinations: All Destinations
+  food_cuisine: Food & Cuisine
+  stays_hotels: Stays & Hotels
+  no_destinations: No destinations found
+  search_destinations: Search destinations...
+  destinations_found: "{count} destination(s) found"
+  no_results_for: 'No results for "{query}"'
+  try_different: Try a different search term
+  error_prefix: "Error:"
+
+interests_list:
+  adventure: Adventure
+  cultural: Cultural
+  nature_wildlife: Nature & Wildlife
+  historical: Historical
+  food_cuisine: Food & Cuisine
+  beach_relaxation: Beach & Relaxation
+  mountain_trekking: Mountain Trekking
+  spiritual: Spiritual
+  shopping: Shopping
+  nightlife: Nightlife
+  photography: Photography
+  architecture: Architecture
+
+
+# === NEW SECTIONS ===
+
+signup:
+  title: Create Account
+  subtitle: Please fill in the details to sign up
+  i_am_a: I am a
+  confirm_password: Confirm Password
+  already_have_account: "Already have an account? "
+  signup_error: An error occurred during signup
+
+language_picker:
+  change_language: Change Language
+  jharkhand_languages: "— Jharkhand Languages —"
+  other_languages: "— Other Languages —"
+
+arvr:
+  panoview: Panoview
+  ar_view: AR View
+
+price:
+  per_hour: "₹{amount}/hr"
+  currency: "₹{amount}"
+  range_min: "₹0"
+  range_max: "₹2000"
+
+trip_connections:
+  title: Trip Connections
+  active_trips: Active Trips
+  my_trips: My Trips
+  joined: Joined
+  create_trip: Create Trip
+  no_trips: No trips available
+  destination: Destination
+  select_destination: Select a destination
+  max_members: Maximum Members
+  people: people
+  start_datetime: Start Date & Time
+  end_datetime: End Date & Time
+  members: Members
+  full: FULL
+  slots_left: slots left
+  created_by: Created by
+  you: You
+  join: Join Trip
+  cancel: Cancel Trip
+  cancel_trip: Cancel Trip?
+  cancel_confirm: Are you sure you want to cancel this trip? All members will be notified.
+  joined_success: Successfully joined the trip!
+  cancelled_success: Trip cancelled successfully
+  created_success: Trip created successfully!
+  trip_cancelled: This trip has been cancelled
+  trip_expired: This trip has expired
+  already_joined: Already Joined
+  end_before_start: End time must be after start time

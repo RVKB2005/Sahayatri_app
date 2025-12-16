@@ -1,0 +1,599 @@
+login:
+  title: लॉगिन
+  mobile: मोबाइल नंबर दर्ज करें
+  email: ई-मेल पता
+  password: पासवर्ड
+  forgot_password: पासवर्ड भूल गए ?
+  login_button: लॉगिन
+  signup_prompt: क्या आपका खाता नहीं है?
+  signup_cta: साइन अप
+  role_prompt: जारी रखने के लिए अपनी भूमिका चुनें
+  tourist: पर्यटक
+  vendor: विक्रेता
+  welcome_header: स्वागत है...
+  dept_header: झारखंड पर्यटन विभाग
+  language: भाषा
+  enter_credentials: "कृपया अपना ईमेल और पासवर्ड दर्ज करें"
+  login_error: "लॉगिन के दौरान एक त्रुटि हुई"
+  invalid_credentials: "अमान्य ईमेल या पासवर्ड"
+  too_many_attempts: "बहुत अधिक लॉगिन प्रयास हुए हैं। कृपया बाद में पुनः प्रयास करें"
+home:
+  welcome: सहयात्री में आपका स्वागत है
+  greeting: स्वागत है
+  guest: अतिथि
+  explore_title: झारखंड का अन्वेषण करें
+  explore_subtitle: एआई-संचालित डिजिटल पर्यटन
+  explore_cta: अभी अन्वेषण करें
+  current_temp: वर्तमान तापमान
+  aqi: वायु गुणवत्ता सूचकांक (AQI)
+  destinations: गंतव्य
+  see_all: सभी देखें
+  category_nature: प्रकृति
+  category_cultural: सांस्कृतिक
+  category_adventure: रोमांच
+  category_food: भोजन
+  category_spiritual: आध्यात्मिक
+  category_culture: संस्कृति
+  arvr_title: "एआर/वीआर अनुभव\nवर्चुअल झारखंड में कदम रखें"
+  arvr_cta: 360° दृश्य
+  upcoming_events: आगामी कार्यक्रम
+  sos: एसओएस
+  recommended_for_you: आपके लिए अनुशंसित
+  gallery: गैलरी
+  connect_with_jharkhand: झारखंड से जुड़ें
+  explore_arrow: "अन्वेषण करें →"
+  weather: मौसम
+  air_quality: वायु गुणवत्ता
+  no_destinations: कोई गंतव्य उपलब्ध नहीं
+  social_instagram: इंस्टाग्राम
+  social_twitter: ट्विटर
+  social_youtube: यूट्यूब
+  good_morning(name): "सुप्रभात, $name! ☀️"
+  good_afternoon(name): "नमस्कार, $name! 🌤️"
+  good_evening(name): "शुभ संध्या, $name! 🌙"
+  event_sarhul: सरहुल पर्व
+  event_sarhul_desc: प्रकृति और साल वृक्ष का जश्न मनाने वाला सबसे लोकप्रिय आदिवासी त्योहार।
+  event_karma: करमा पूजा
+  event_karma_desc: प्रकृति और फसल का त्योहार, करम वृक्ष का उत्सव।
+map:
+  title: सहयात्री मानचित्र
+  search_hint: स्थानों की खोज करें...
+  error_location_denied: स्थान तक पहुंचा नहीं जा सका
+  tooltip_current_location: वर्तमान स्थान पर जाएं
+  all_destinations: सभी गंतव्य
+  load_failed: "गंतव्य लोड करने में विफल: {error}"
+explore:
+  appbar_title: झारखंड का अन्वेषण करें
+  search_hint: गंतव्यों की खोज करें
+  popular: लोकप्रिय गंतव्य
+  quick_links: त्वरित लिंक
+  quick_map: मानचित्र
+  quick_hotels: होटल
+  quick_transport: परिवहन
+  quick_events: कार्यक्रम
+  quick_services: सेवाएं
+  quick_saved: सहेजे गए
+  categories: श्रेणियां
+  category_all: सभी
+  category_temples: मंदिर
+  category_waterfalls: झरने
+  category_hills: पहाड़ी
+  category_wildlife: वन्यजीव
+  category_museums: संग्रहालय
+  no_results: कोई गंतव्य नहीं मिला
+  try_different: एक अलग खोज का प्रयास करें
+  recommended: अनुशंसित
+  card_betla_sub: बाघों और विविध वन्यजीव के लिए प्रसिद्ध राष्ट्रीय उद्यान
+  card_rajrappa_sub: दामोदर नदी के किनारे स्थित प्राचीन शक्ति पीठ
+dashboard:
+  title: डैशबोर्ड
+  welcome_back: स्वागत वापस
+  profile_completion: प्रोफाइल पूर्णता
+  complete_profile: बेहतर अनुशंसाओं के लिए अपना प्रोफाइल पूरा करें
+  edit_profile: प्रोफाइल संपादित करें
+  stats: आंकड़े
+  total_listings: कुल लिस्टिंग
+  total_sales: कुल बिक्री
+  active_listings: सक्रिय लिस्टिंग
+  pending_orders: लंबित ऑर्डर
+  average_rating: औसत रेटिंग
+  active_bookings: सक्रिय बुकिंग
+  monthly_revenue: मासिक राजस्व
+  revenue_this_month: इस महीने का राजस्व
+  last_updated: अंतिम अपडेट
+  performance: प्रदर्शन
+  view_analytics: एनालिटिक्स देखें
+  order_completion_rate: ऑर्डर पूर्ति दर
+  week_1: सप्ताह 1
+  week_2: सप्ताह 2
+  week_3: सप्ताह 3
+  week_4: सप्ताह 4
+  quick_actions: त्वरित क्रियाएं
+  add_listing: लिस्टिंग जोड़ें
+  manage_bookings: बुकिंग प्रबंधित करें
+  promote_business: व्यवसाय को बढ़ावा दें
+  view_reviews: समीक्षाएं देखें
+  recent_activity: हाल की गतिविधि
+  recent_bookings: हाल की बुकिंग
+  recent_reviews: हाल की समीक्षाएं
+  no_recent_activity: कोई हाल की गतिविधि नहीं
+  notifications: सूचनाएं
+  view_all: सभी देखें
+  mark_all_read: सभी को पढ़ा हुआ मार्क करें
+  no_notifications: कोई नई सूचना नहीं
+emergency:
+  title: आपातकालीन सेवाएं
+  subtitle: आपात स्थिति के मामले में तेजी से मदद प्राप्त करें
+  header: आपातकालीन सेवाएं
+  subheader: आपात स्थिति के मामले में तेजी से मदद प्राप्त करें
+  call_services: आपातकालीन सेवाओं को कॉल करें
+  notify_contacts: आपातकालीन संपर्कों को सूचित करें
+  contacts_header: आपातकालीन संपर्क
+  police: पुलिस
+  medical: चिकित्सा
+  fire_department: अग्निशमन विभाग
+  ambulance_services: एम्बुलेंस सेवाएं
+  disaster_management: आपदा प्रबंधन
+  ambulance: एम्बुलेंस
+  fire: फायर ब्रिगेड
+  hospital: अस्पताल
+  tourist_police: पर्यटक पुलिस
+  helpline: हेल्पलाइन
+  women_helpline: महिला हेल्पलाइन
+  child_helpline: बाल हेल्पलाइन
+  disaster: आपदा प्रबंधन
+  emergency_contacts: आपातकालीन संपर्क
+  tourist_helpline: पर्यटक हेल्पलाइन
+  personal_contacts: व्यक्तिगत संपर्क
+  call_now: अभी कॉल करें
+  important_note: महत्वपूर्ण नोट
+  emergency_note: आपात स्थिति में, तत्काल सहायता के लिए 112 डायल करें
+  contact_picker_soon: संपर्क चयनकर्ता जल्द आ रहा है!
+profile:
+  title: प्रोफाइल
+  edit_profile: प्रोफाइल संपादित करें
+  personal_info: व्यक्तिगत जानकारी
+  full_name: पूरा नाम
+  email: ईमेल
+  phone: फोन
+  date_of_birth: जन्म तिथि
+  gender: लिंग
+  nationality: राष्ट्रीयता
+  address: पता
+  account: खाता
+  country: देश
+  joined: शामिल हुए
+  preferences: प्राथमिकताएं
+  language: भाषा
+  currency: मुद्रा
+  notifications: सूचनाएं
+  email_notifications: ईमेल सूचनाएं
+  push_notifications: पुश सूचनाएं
+  security: सुरक्षा
+  change_password: पासवर्ड बदलें
+  two_factor_auth: दो-कारक प्रमाणीकरण
+  privacy_settings: गोपनीयता सेटिंग्स
+  account_settings: खाता सेटिंग्स
+  logout: लॉगआउट
+  sign_out: साइन आउट
+  delete_account: खाता हटाएं
+  save_changes: परिवर्तन सहेजें
+  cancel: रद्द करें
+  empty: कोई डेटा उपलब्ध नहीं
+  settings_edit_profile: प्रोफाइल संपादित करें
+  settings_change_password: पासवर्ड बदलें
+  settings_notifications: सूचनाएं
+  settings_about: के बारे में
+  male: पुरुष
+  female: महिला
+  other: अन्य
+  prefer_not_to_say: नहीं बताना पसंद करें
+common:
+  ok: ठीक है
+  cancel: रद्द करें
+  yes: हाँ
+  no: नहीं
+  save: सहेजें
+  delete: हटाएं
+  edit: संपादित करें
+  add: जोड़ें
+  search: खोजें
+  filter: फ़िल्टर करें
+  sort: छांटें
+  refresh: रिफ्रेश करें
+  loading: लोड हो रहा है...
+  error: त्रुटि
+  success: सफलता
+  warning: चेतावनी
+  info: जानकारी
+  close: बंद करें
+  back: पीछे
+  next: अगला
+  previous: पिछला
+  submit: जमा करें
+  retry: पुनः प्रयास करें
+  skip: छोड़ें
+  continue_action: जारी रखें
+  finish: समाप्त करें
+  home: होम
+  settings: सेटिंग्स
+  profile: प्रोफाइल
+  help: सहायता
+  about: के बारे में
+  feedback: फीडबैक
+  rate_us: हमें रेट करें
+  share: साझा करें
+  logout: लॉगआउट
+  login: लॉगिन
+  register: रजिस्टर करें
+  welcome: स्वागत है
+  goodbye: अलविदा
+  thank_you: धन्यवाद
+  please_wait: कृपया प्रतीक्षा करें...
+  no_internet: कोई इंटरनेट कनेक्शन नहीं
+  server_error: सर्वर त्रुटि। कृपया पुनः प्रयास करें।
+  something_went_wrong: कुछ गलत हो गया
+  try_again: कृपया पुनः प्रयास करें
+  bottom_nav:
+    home: होम
+    map: मानचित्र
+    explore: अन्वेषण करें
+    dashboard: डैशबोर्ड
+    emergency: आपातकालीन
+    profile: प्रोफाइल
+    listing: लिस्टिंग
+    orders: ऑर्डर्स
+    marketplace: मार्केटप्लेस
+    chat: चैट
+
+
+# Additional translations for all screens
+destination:
+  about: परिचय
+  opening_hours: खुलने का समय
+  open_24_7: 24/7 खुला
+  entry_fee: प्रवेश शुल्क
+  free_entry: निःशुल्क प्रवेश
+  adult: वयस्क
+  child: बच्चा
+  foreigner: विदेशी
+  id_required: पहचान पत्र आवश्यक
+  id_proof_required: पहचान प्रमाण आवश्यक
+  id_proof_note: कृपया प्रवेश के लिए वैध सरकारी पहचान पत्र साथ रखें
+  location_details: स्थान विवरण
+  address: पता
+  coordinates: निर्देशांक
+  map: नक्शा
+  get_directions: दिशा-निर्देश प्राप्त करें
+  add_to_trip: यात्रा में जोड़ें
+  reviews: समीक्षाएं
+  write_review: समीक्षा लिखें
+  your_rating: आपकी रेटिंग
+  review_placeholder: अपना अनुभव साझा करें...
+  submit_review: समीक्षा जमा करें
+  update_review: समीक्षा अपडेट करें
+  no_reviews: अभी तक कोई समीक्षा नहीं
+  be_first_review: पहली समीक्षा लिखें!
+  helpful: सहायक
+  report: रिपोर्ट करें
+  edit_review: ऊपर अपनी समीक्षा संपादित करें
+  select_rating: कृपया रेटिंग चुनें
+  review_submitted: समीक्षा जमा हो गई!
+  review_updated: समीक्षा अपडेट हो गई!
+  open_in_maps: मैप में खोलें
+  you: आप
+
+itinerary:
+  title: आपकी यात्रा योजना
+  add_activity: गतिविधि जोड़ें
+  edit_activity: गतिविधि संपादित करें
+  delete_activity: गतिविधि हटाएं
+  day: दिन
+  morning: सुबह
+  afternoon: दोपहर
+  evening: शाम
+  night: रात
+  duration: अवधि
+  notes: नोट्स
+  save_itinerary: यात्रा योजना सहेजें
+  share_itinerary: यात्रा योजना साझा करें
+  download_pdf: PDF डाउनलोड करें
+  add_to_calendar: कैलेंडर में जोड़ें
+  opening_calendar: Google कैलेंडर खोल रहे हैं...
+  feature_coming_soon: सुविधा जल्द आ रही है
+  select_dates_first: कृपया पहले अपनी यात्रा तिथियां चुनें।
+  trip_added_success: यात्रा Google कैलेंडर में सफलतापूर्वक जोड़ी गई!
+  calendar_opened_success: Google कैलेंडर सफलतापूर्वक खोला गया!
+  add_manually_title: Google कैलेंडर में मैन्युअल रूप से जोड़ें
+  add_manually_step1: "1. Google कैलेंडर ऐप खोलें या calendar.google.com पर जाएं"
+  add_manually_step2: "2. नया इवेंट बनाने के लिए \"+\" पर क्लिक करें"
+  add_manually_step3: "3. इन विवरणों का उपयोग करें:"
+  event_title: "शीर्षक: सहयात्री यात्रा - झारखंड रोमांच"
+  event_location: "स्थान: झारखंड, भारत"
+  event_copied: इवेंट विवरण क्लिपबोर्ड पर कॉपी किया गया!
+  pdf_saved: PDF सहेजा गया और साझा करने के लिए तैयार!
+  pdf_error: PDF नहीं बना सका। कृपया पुनः प्रयास करें।
+  bookmarked_success: यात्रा योजना सफलतापूर्वक बुकमार्क की गई!
+  add_coming_soon: जोड़ने की सुविधा जल्द आ रही है
+  edit_coming_soon: संपादन सुविधा जल्द आ रही है
+  adding_to_calendar: Google कैलेंडर में गतिविधियां जोड़ रहे हैं...
+  all_added_success: सभी यात्रा गतिविधियां Google कैलेंडर में सफलतापूर्वक जोड़ी गईं!
+  some_failed: "{count} गतिविधियां नहीं जोड़ी जा सकीं। कृपया Google कैलेंडर जांचें।"
+  opening_browser: ब्राउज़र में Google कैलेंडर खोल रहे हैं...
+  calendar_error: Google कैलेंडर नहीं खोल सका। कृपया मैन्युअल रूप से इवेंट जोड़ें।
+  add_manually_warning: कृपया यात्रा योजना को Google कैलेंडर में मैन्युअल रूप से जोड़ें।
+  jharkhand_adventure: झारखंड रोमांच
+  sahayatri_travel_plan: सहयात्री यात्रा योजना
+  save_as_pdf: PDF के रूप में सहेजें
+
+stay_food:
+  title: रहना और खाना
+  hotels: होटल
+  restaurants: रेस्तरां
+  homestays: होमस्टे
+  resorts: रिसॉर्ट
+  no_items: कोई आइटम नहीं मिला
+  book_now: अभी बुक करें
+  view_details: विवरण देखें
+  price_per_night: प्रति रात
+  opening_booking: बुकिंग पेज खोल रहे हैं...
+
+marketplace:
+  title: झारखंड पर्यटन बाज़ार
+  handicrafts: हस्तशिल्प
+  souvenirs: स्मृति चिन्ह
+  local_products: स्थानीय उत्पाद
+  add_to_cart: कार्ट में जोड़ें
+  cart_coming_soon: कार्ट सुविधा जल्द आ रही है!
+  buy_now: अभी खरीदें
+  price: कीमत
+  featured_items: विशेष आइटम
+  popular_handicrafts: लोकप्रिय हस्तशिल्प
+  view_cart: कार्ट देखें
+  search_placeholder: "हस्तशिल्प, कार्यक्रम, रहना खोजें...."
+  events: कार्यक्रम
+  homestays: होमस्टे
+  casting: कास्टिंग
+  add: जोड़ें
+  added_to_cart: "{name} कार्ट में जोड़ा गया!"
+
+chat:
+  title: AI सहायक
+  type_message: अपना संदेश लिखें...
+  send: भेजें
+  view_fullscreen: पूर्ण स्क्रीन देखें और सहेजें
+  clear_chat: चैट साफ़ करें
+  ai_thinking: AI सोच रहा है...
+  chatbot_title: सहयात्री चैटबॉट
+  generated_itinerary: बनाई गई यात्रा योजना
+  ask_placeholder: झारखंड पर्यटन के बारे में पूछें...
+
+bookmarks:
+  title: बुकमार्क की गई यात्राएं
+  remove_bookmark: बुकमार्क हटाएं?
+  remove_confirm: यह यात्रा बुकमार्क से हटा दी जाएगी।
+  remove: हटाएं
+  bookmark_removed: बुकमार्क हटा दिया गया
+  empty_title: अभी तक कोई बुकमार्क की गई यात्रा नहीं
+  empty_subtitle: यहां देखने के लिए प्लानर या चैट से यात्रा सहेजें।
+
+dialogs:
+  exit_app: ऐप से बाहर निकलें?
+  exit_confirm: क्या आप ऐप से बाहर निकलना चाहते हैं?
+  select_language: भाषा चुनें
+  confirm: पुष्टि करें
+  are_you_sure: क्या आप सुनिश्चित हैं?
+
+weather:
+  current_temp: वर्तमान तापमान
+  feels_like: महसूस होता है
+  humidity: आर्द्रता
+  wind_speed: हवा की गति
+  weather_unavailable: मौसम डेटा उपलब्ध नहीं
+
+errors:
+  load_failed: लोड करने में विफल
+  network_error: नेटवर्क त्रुटि
+  try_again: कृपया पुनः प्रयास करें
+  could_not_launch: लॉन्च नहीं कर सका
+  error_launching: लिंक खोलने में त्रुटि
+  weather_unavailable: "मौसम डेटा उपलब्ध नहीं: {error}"
+  could_not_launch_url: "{url} लॉन्च नहीं कर सका"
+  error_launching_link: "लिंक खोलने में त्रुटि: {error}"
+  generic_error: "त्रुटि: {error}"
+
+actions:
+  view: देखें
+  view_all: सभी देखें
+  see_all: सभी देखें
+  retry: पुनः प्रयास करें
+  refresh: रिफ्रेश करें
+  share: साझा करें
+  save: सहेजें
+  cancel: रद्द करें
+  confirm: पुष्टि करें
+  done: हो गया
+  apply: लागू करें
+  clear: साफ़ करें
+
+  register: रजिस्टर करें
+  continue_btn: जारी रखें
+  next: अगला
+  previous: पिछला
+  get_started: शुरू करें
+  close: बंद करें
+  copy_details: विवरण कॉपी करें
+
+ai_planner:
+  title: AI यात्रा योजनाकार
+  describe_trip: अपनी आदर्श यात्रा का वर्णन करें
+  trip_placeholder: "उदा., मैं 3 दिनों में झरने और मंदिरों का अन्वेषण करना चाहता हूं..."
+  generate: यात्रा कार्यक्रम बनाएं
+  generating: आपकी सही यात्रा योजना बना रहे हैं...
+  regenerate: फिर से बनाएं
+  save_plan: योजना सहेजें
+  step_of: "चरण {current} का {total}"
+  select_dates: अपनी यात्रा तिथियां चुनें
+  choose_interests: अपनी रुचियां चुनें
+  set_budget: अपना बजट सेट करें और समीक्षा करें
+  select_travel_dates: अपनी यात्रा तिथियां चुनें
+  choose_when: चुनें कि आप कब यात्रा करना चाहते हैं
+  start_date: प्रारंभ तिथि
+  end_date: समाप्ति तिथि
+  select_start_date: प्रारंभ तिथि चुनें
+  select_end_date: समाप्ति तिथि चुनें
+  select_interests: अपनी रुचियां चुनें
+  select_multiple: चुनें कि आप क्या करना पसंद करते हैं (कई चुनें)
+  set_your_budget: अपना बजट सेट करें
+  enter_budget: यात्रा के लिए अपना अनुमानित बजट दर्ज करें
+  budget_inr: बजट (INR)
+  enter_your_budget: अपना बजट दर्ज करें
+  trip_summary: यात्रा सारांश
+  dates: तिथियां
+  interests: रुचियां
+  budget: बजट
+  add_to_calendar: कैलेंडर में जोड़ें
+  calendar_success: यात्रा Google कैलेंडर में सफलतापूर्वक जोड़ी गई!
+  calendar_opened: Google कैलेंडर सफलतापूर्वक खोला गया!
+  select_both_dates: कृपया प्रारंभ और समाप्ति दोनों तिथियां चुनें।
+  select_one_interest: कृपया कम से कम एक रुचि चुनें।
+  add_manually: Google कैलेंडर में मैन्युअल रूप से जोड़ें
+  add_manually_desc: कृपया इवेंट मैन्युअल रूप से जोड़ें
+  open_calendar: Google कैलेंडर ऐप खोलें या calendar.google.com पर जाएं
+  click_create: नया इवेंट बनाने के लिए "+" पर क्लिक करें
+  use_details: इन विवरणों का उपयोग करें
+  event_copied: इवेंट विवरण क्लिपबोर्ड पर कॉपी किया गया!
+
+vendor:
+  enter_name: अपना पूरा नाम दर्ज करें
+  enter_phone: अपना फोन नंबर दर्ज करें
+  enter_email: अपना ईमेल पता दर्ज करें
+  category_artisan: कारीगर
+  category_homestay: होमस्टे
+  category_food: खाद्य प्रदाता
+  category_guide: सांस्कृतिक गाइड
+
+onboarding:
+  your_interests: आपकी रुचियां
+  what_do_you_love: आपको क्या पसंद है?
+  select_few_interests: अपने अनुभव को व्यक्तिगत बनाने में हमारी मदद के लिए कुछ रुचियां चुनें।
+  interest_nature: प्रकृति
+  interest_culture: संस्कृति
+  interest_adventure: रोमांच
+  interest_spiritual: आध्यात्मिक
+  interest_wildlife: वन्यजीव
+  interest_food: भोजन
+  interest_history: इतिहास
+  interest_trekking: ट्रेकिंग
+  find_guides: विशेषज्ञ गाइड खोजें
+  connect_guides: व्यक्तिगत अनुभव के लिए सत्यापित स्थानीय गाइड से जुड़ें।
+  stay_safe: सुरक्षित रहें
+  safety_features: चिंता मुक्त यात्रा के लिए एकीकृत SOS और सुरक्षा सुविधाएं।
+  discover_culture: संस्कृति की खोज करें
+  immerse_heritage: समृद्ध आदिवासी विरासत और त्योहारों में डूबें।
+
+guides:
+  find_guide: गाइड खोजें
+  no_guides_match: आपके फ़िल्टर से कोई गाइड मेल नहीं खाता
+  per_hour: /घंटा
+  years_exp: वर्ष अनुभव
+  contact_guide: गाइड से संपर्क करें
+  filter_guides: गाइड फ़िल्टर करें
+  min_rating: न्यूनतम रेटिंग
+  max_price: प्रति घंटा अधिकतम मूल्य
+  apply_filters: फ़िल्टर लागू करें
+  about: परिचय
+  certifications: प्रमाणपत्र
+  book_a_guide: गाइड बुक करें
+  select_date: तिथि चुनें
+  select_time: समय चुनें
+  no_date_selected: कोई तिथि नहीं चुनी गई
+  no_time_selected: कोई समय नहीं चुना गया
+  duration_hours: अवधि (घंटे)
+  total_price: कुल मूल्य
+  confirm_booking: बुकिंग की पुष्टि करें
+  booking_confirmed: बुकिंग की पुष्टि हो गई!
+  booking_success: "{name} के साथ आपकी बुकिंग की पुष्टि हो गई है!"
+  confirmation_sent: आपको अपने पंजीकृत ईमेल और फोन नंबर पर पुष्टि प्राप्त होगी।
+
+category_grid:
+  all_destinations: सभी गंतव्य
+  food_cuisine: भोजन और व्यंजन
+  stays_hotels: रहना और होटल
+  no_destinations: कोई गंतव्य नहीं मिला
+  search_destinations: गंतव्य खोजें...
+  destinations_found: "{count} गंतव्य मिले"
+  no_results_for: '"{query}" के लिए कोई परिणाम नहीं'
+  try_different: एक अलग खोज शब्द आज़माएं
+  error_prefix: "त्रुटि:"
+
+interests_list:
+  adventure: रोमांच
+  cultural: सांस्कृतिक
+  nature_wildlife: प्रकृति और वन्यजीव
+  historical: ऐतिहासिक
+  food_cuisine: भोजन और व्यंजन
+  beach_relaxation: समुद्र तट और आराम
+  mountain_trekking: पर्वत ट्रेकिंग
+  spiritual: आध्यात्मिक
+  shopping: खरीदारी
+  nightlife: नाइटलाइफ
+  photography: फोटोग्राफी
+  architecture: वास्तुकला
+
+
+# === NEW SECTIONS ===
+
+signup:
+  title: खाता बनाएं
+  subtitle: साइन अप करने के लिए कृपया विवरण भरें
+  i_am_a: मैं एक हूं
+  confirm_password: पासवर्ड की पुष्टि करें
+  already_have_account: "पहले से खाता है? "
+  signup_error: साइन अप के दौरान एक त्रुटि हुई
+
+language_picker:
+  change_language: भाषा बदलें
+  jharkhand_languages: "— झारखंड की भाषाएं —"
+  other_languages: "— अन्य भाषाएं —"
+
+arvr:
+  panoview: पैनोव्यू
+  ar_view: AR दृश्य
+
+price:
+  per_hour: "₹{amount}/घंटा"
+  currency: "₹{amount}"
+  range_min: "₹0"
+  range_max: "₹2000"
+
+
+trip_connections:
+  title: यात्रा कनेक्शन
+  active_trips: सक्रिय यात्राएं
+  my_trips: मेरी यात्राएं
+  joined: शामिल हुए
+  create_trip: यात्रा बनाएं
+  no_trips: कोई यात्रा उपलब्ध नहीं
+  destination: गंतव्य
+  select_destination: गंतव्य चुनें
+  max_members: अधिकतम सदस्य
+  people: लोग
+  start_datetime: प्रारंभ तिथि और समय
+  end_datetime: समाप्ति तिथि और समय
+  members: सदस्य
+  full: भरा हुआ
+  slots_left: स्लॉट बाकी
+  created_by: द्वारा बनाया गया
+  you: आप
+  join: यात्रा में शामिल हों
+  cancel: यात्रा रद्द करें
+  cancel_trip: यात्रा रद्द करें?
+  cancel_confirm: क्या आप वाकई इस यात्रा को रद्द करना चाहते हैं? सभी सदस्यों को सूचित किया जाएगा।
+  joined_success: यात्रा में सफलतापूर्वक शामिल हुए!
+  cancelled_success: यात्रा सफलतापूर्वक रद्द हो गई
+  created_success: यात्रा सफलतापूर्वक बनाई गई!
+  trip_cancelled: यह यात्रा रद्द कर दी गई है
+  trip_expired: यह यात्रा समाप्त हो गई है
+  already_joined: पहले से शामिल
+  end_before_start: समाप्ति समय प्रारंभ समय के बाद होना चाहिए

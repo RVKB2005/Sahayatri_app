@@ -1,0 +1,190 @@
+================================================================================
+                        SAHAYATRI PROJECT - GRADLE CONFIGURATION REFERENCE
+================================================================================
+
+This file contains the current working Gradle configuration and dependencies for the
+Sahayatri Flutter project. Use this reference to fix build errors and maintain
+consistency in future updates.
+
+Last Updated: 2025-11-30
+Status: ✅ BUILD WORKING - JVM Target Compatibility Issue RESOLVED
+
+================================================================================
+                            PROJECT STRUCTURE
+================================================================================
+- Flutter SDK: ^3.8.1
+- Platform: Android (Primary), iOS, Web, Windows, macOS, Linux
+- Build Status: Successfully builds APK
+
+================================================================================
+                            GRADLE VERSIONS
+================================================================================
+Gradle Wrapper Version: 8.12
+Distribution URL: https://services.gradle.org/distributions/gradle-8.12-all.zip
+
+================================================================================
+                            JVM CONFIGURATION
+================================================================================
+✅ CRITICAL FIX APPLIED: JVM Target Compatibility Issue RESOLVED
+
+The following configuration ensures JVM 17 compatibility across all subprojects:
+
+1. ROOT build.gradle.kts (android/build.gradle.kts):
+   - Java Toolchain: Java 17
+   - Kotlin JVM Target: 17
+   - Java Source/Target Compatibility: VERSION_17
+
+2. APP LEVEL build.gradle.kts (android/app/build.gradle.kts):
+   - compileOptions: sourceCompatibility = JavaVersion.VERSION_17
+   - compileOptions: targetCompatibility = JavaVersion.VERSION_17
+   - kotlinOptions.jvmTarget = "17"
+   - KotlinCompile tasks configured for JVM 17
+
+3. gradle.properties:
+   - kotlin.jvm.target.validation.mode=warning (Treats mismatches as warnings)
+
+================================================================================
+                            ANDROID CONFIGURATION
+================================================================================
+App Configuration (android/app/build.gradle.kts):
+- namespace: "com.example.sahayatri"
+- compileSdk: flutter.compileSdkVersion
+- minSdk: 23
+- targetSdk: flutter.targetSdkVersion
+- ndkVersion: "27.0.12077973"
+- NDK ABI Filters: arm64-v8a, armeabi-v7a
+
+================================================================================
+                            FLUTTER DEPENDENCIES
+================================================================================
+Core Dependencies:
+- flutter sdk: flutter
+- page_transition: ^2.0.9
+- flutter_map: ^8.2.1
+- latlong2: ^0.9.0
+- flutter_dotenv: ^5.0.2
+- flutter_ai_toolkit: ^0.6.8
+- google_generative_ai: ^0.4.6
+- geolocator: ^11.0.0
+- http: ^1.0.0
+- provider: ^6.0.5
+- geocoding: ^2.1.1
+
+Firebase Dependencies:
+- firebase_core: ^3.15.2
+- firebase_auth: ^5.7.0
+- cloud_firestore: ^5.0.0
+- firebase_app_check: ^0.3.2+10
+
+Platform Dependencies:
+- connectivity_plus: ^5.0.2
+- sensors_plus: ^7.0.0
+- url_launcher: ^6.1.14
+- shared_preferences: ^2.2.2
+- add_2_calendar: ^2.1.0
+
+UI Dependencies:
+- cupertino_icons: ^1.0.8
+- panorama_viewer: (no version specified)
+- model_viewer_plus: (no version specified)
+
+Localization:
+- flutter_localizations: sdk
+- slang: ^3.30.0
+- slang_flutter: ^3.30.0
+
+Dev Dependencies:
+- flutter_test: sdk
+- flutter_lints: ^5.0.0
+- build_runner: ^2.4.10
+- slang_build_runner: ^3.30.0
+- flutter_launcher_icons: ^0.13.1
+
+================================================================================
+                            KNOWN ISSUES & SOLUTIONS
+================================================================================
+
+1. JVM Target Compatibility Error (RESOLVED):
+   Problem: "Inconsistent JVM-target compatibility detected for tasks 
+            'compileDebugJavaWithJavac' (11) and 'compileDebugKotlin' (17)"
+   
+   Solution Applied:
+   - Added Java toolchain configuration in root build.gradle.kts
+   - Set kotlinOptions.jvmTarget = "17" for all KotlinCompile tasks
+   - Set Java source/target compatibility to VERSION_17
+   - Added kotlin.jvm.target.validation.mode=warning in gradle.properties
+
+2. Plugin Dependencies:
+   Some plugins like camera_android_camerax, add_2_calendar, webview_flutter_android
+   may have caching issues. The JVM toolchain configuration ensures they compile
+   with the correct JVM target.
+
+3. Add to Calendar Functionality (FIXED):
+   Problem: Calendar button not working due to missing permissions and plugin registration issues
+   
+   Solution Applied:
+   - Added calendar permissions (READ_CALENDAR, WRITE_CALENDAR) to AndroidManifest.xml
+   - Removed permission_handler dependency due to registration issues
+   - Used add_2_calendar plugin's built-in permission handling
+   - Implemented proper error handling with user-friendly feedback
+   - Enhanced calendar events with better descriptions and reminders
+   - Added calendar functionality to both AI planner and itinerary view screens
+
+================================================================================
+                            BUILD COMMANDS
+================================================================================
+Clean Build (Recommended after dependency changes):
+flutter clean
+flutter pub get
+flutter build apk --debug
+
+Standard Build:
+flutter build apk --debug
+
+Release Build:
+flutter build apk --release
+
+================================================================================
+                            TROUBLESHOOTING STEPS
+================================================================================
+
+If JVM Target Error Reoccurs:
+1. Stop Gradle daemon: cd android && ./gradlew --stop
+2. Clean build: flutter clean
+3. Remove build directories: Remove-Item -Recurse -Force build, android/.gradle
+4. Get dependencies: flutter pub get
+5. Build: flutter build apk --debug
+
+If Plugin Compilation Issues:
+1. Verify JVM toolchain configuration in android/build.gradle.kts
+2. Check gradle.properties for kotlin.jvm.target.validation.mode=warning
+3. Ensure all subprojects have JVM 17 configuration
+
+If Cache Issues:
+1. Stop Gradle daemon
+2. Clean all build artifacts
+3. Restart IDE
+4. Rebuild from clean state
+
+================================================================================
+                            IMPORTANT NOTES
+================================================================================
+
+1. JVM 17 Configuration is CRITICAL - Do not downgrade to JVM 11
+2. Always run flutter clean after major dependency updates
+3. The Java toolchain configuration ensures all plugins use JVM 17
+4. Gradle 8.12 is compatible with Flutter SDK ^3.8.1
+5. NDK version 27.0.12077973 is specified for native compatibility
+
+================================================================================
+                            VERSION COMPATIBILITY MATRIX
+================================================================================
+Flutter SDK: ^3.8.1  ✅ Compatible
+Gradle: 8.12        ✅ Compatible  
+JVM Target: 17      ✅ Required (FIXED APPLIED)
+Android minSdk: 23  ✅ Working
+NDK: 27.0.12077973 ✅ Specified
+
+================================================================================
+END OF CONFIGURATION REFERENCE
+================================================================================

@@ -1,0 +1,478 @@
+# Santali (ᱥᱟᱱᱛᱟᱲᱤ / संताली) - Jharkhand Regional Language
+# Note: Using Devanagari script for broader compatibility
+login:
+  title: लॉगिन
+  mobile: मोबाइल नंबर टिकाक
+  email: ई-मेल ठिकाना
+  password: पासवर्ड
+  forgot_password: पासवर्ड हाराओ आकाना ?
+  login_button: लॉगिन
+  signup_prompt: आमाक खाता बानुक आ?
+  signup_cta: साइन अप
+  role_prompt: आगे सेन लागित आमाक काम बाछाव
+  tourist: घुमाक मानवा
+  vendor: बेपारी
+  welcome_header: सुस्वागतम...
+  dept_header: झारखंड घुमाक विभाग
+  language: रोड़
+  enter_credentials: "दाया करे आमाक ईमेल आर पासवर्ड टिकाक"
+  login_error: "लॉगिन रे भुल होय आकाना"
+  invalid_credentials: "भुल ईमेल नाहाक पासवर्ड"
+  too_many_attempts: "बाड़ती बार कोसिस होय गेया। तायोम फिर कोसिस करा"
+home:
+  welcome: सहयात्री रे आमाक सुस्वागतम
+  greeting: सहयात्री
+  guest: पाहुना
+  explore_title: झारखंड घुमाक
+  explore_subtitle: AI-संचालित डिजिटल घुमाक
+  explore_cta: नित घुमाक
+  current_temp: नितोक तापमान
+  aqi: हावा गुणवत्ता
+  destinations: ठाइं
+  see_all: जोतो नेल
+  category_nature: जंगल
+  category_cultural: संस्कृति
+  category_adventure: रोमांच
+  category_food: जोम
+  arvr_title: "AR/VR अनुभव\nवर्चुअल झारखंड रे हिजुक"
+  arvr_cta: 360° नेल
+  upcoming_events: हिजुक वाला कार्यक्रम
+  sos: SOS
+map:
+  title: सहयात्री नक्शा
+  search_hint: ठाइं सेंदरा...
+  error_location_denied: ठाइं बाड़ बाय
+  tooltip_current_location: नितोक ठाइं रे सेन
+explore:
+  appbar_title: झारखंड घुमाक
+  search_hint: ठाइं सेंदरा
+  popular: नामी ठाइं
+  quick_links: जालदी लिंक
+  quick_map: नक्शा
+  quick_hotels: होटल
+  quick_transport: यातायात
+  quick_events: कार्यक्रम
+  quick_services: सेवा
+  quick_saved: बाचाव आकाना
+  categories: भाग
+  category_all: जोतो
+  category_temples: थान
+  category_waterfalls: दाक झरना
+  category_hills: बुरु
+  category_wildlife: जंगली जानवार
+  category_museums: संग्रहालय
+  no_results: कोय ठाइं बाड़ बाय
+  try_different: आर सेंदरा करा
+  recommended: सिफारिस आकाना
+  card_betla_sub: बाघ आर जंगली जानवार लागित नामी राष्ट्रीय उद्यान
+  card_rajrappa_sub: दामोदर गाड़ा तीर रे पुरान शक्ति पीठ
+dashboard:
+  title: डैशबोर्ड
+  welcome_back: फिर सुस्वागतम
+  profile_completion: प्रोफाइल पूरा
+  complete_profile: बढ़िया सिफारिस लागित प्रोफाइल पूरा करा
+  edit_profile: प्रोफाइल बदला
+  stats: आंकड़ा
+  total_listings: जोतो लिस्टिंग
+  total_sales: जोतो बिक्री
+  active_listings: चालू लिस्टिंग
+  pending_orders: बाकी ऑर्डर
+  average_rating: औसत रेटिंग
+  active_bookings: चालू बुकिंग
+  monthly_revenue: चांदो रे कमाई
+  revenue_this_month: नोवा चांदो रे कमाई
+  last_updated: आखिर अपडेट
+  performance: प्रदर्शन
+  view_analytics: एनालिटिक्स नेल
+  order_completion_rate: ऑर्डर पूरा होवाक दर
+  week_1: हाप्ता 1
+  week_2: हाप्ता 2
+  week_3: हाप्ता 3
+  week_4: हाप्ता 4
+  quick_actions: जालदी काम
+  add_listing: लिस्टिंग मेसा
+  manage_bookings: बुकिंग संभाला
+  promote_business: बेपार बाड़हाव
+  view_reviews: समीक्षा नेल
+  recent_activity: नावा गतिविधि
+  recent_bookings: नावा बुकिंग
+  recent_reviews: नावा समीक्षा
+  no_recent_activity: कोय नावा गतिविधि बानुक आ
+  notifications: खबर
+  view_all: जोतो नेल
+  mark_all_read: जोतो पढ़ल मार्क करा
+  no_notifications: कोय नावा खबर बानुक आ
+emergency:
+  title: आपातकालीन सेवा
+  subtitle: मुसीबत रे जालदी गोड़ो ला
+  header: आपातकालीन सेवा
+  subheader: मुसीबत रे जालदी गोड़ो ला
+  call_services: आपातकालीन सेवा रे फोन करा
+  notify_contacts: आपातकालीन संपर्क के खबर दा
+  contacts_header: आपातकालीन संपर्क
+  police: पुलिस
+  medical: दाक्तर
+  fire_department: सेंगेल बुझाव विभाग
+  ambulance_services: एम्बुलेंस सेवा
+  disaster_management: आपदा प्रबंधन
+  ambulance: एम्बुलेंस
+  fire: फायर ब्रिगेड
+  hospital: दाक्तर खाना
+  tourist_police: घुमाक पुलिस
+  helpline: हेल्पलाइन
+  women_helpline: कुड़ी हेल्पलाइन
+  child_helpline: गिदरा हेल्पलाइन
+  disaster: आपदा प्रबंधन
+  emergency_contacts: आपातकालीन संपर्क
+  tourist_helpline: घुमाक हेल्पलाइन
+  personal_contacts: आपनार संपर्क
+  call_now: नित फोन करा
+  important_note: जरूरी कथा
+  emergency_note: मुसीबत रे तुरंत गोड़ो लागित 112 डायल करा
+profile:
+  title: प्रोफाइल
+  edit_profile: प्रोफाइल बदला
+  personal_info: आपनार जानकारी
+  full_name: पूरा नुतुम
+  email: ईमेल
+  phone: फोन
+  date_of_birth: जानाम तारीख
+  gender: लिंग
+  nationality: राष्ट्रीयता
+  address: ठिकाना
+  account: खाता
+  country: दिसोम
+  joined: मेल आकाना
+  preferences: पसंद
+  language: रोड़
+  currency: टाका
+  notifications: खबर
+  email_notifications: ईमेल खबर
+  push_notifications: पुश खबर
+  security: सुरक्षा
+  change_password: पासवर्ड बदला
+  two_factor_auth: दो-कारक प्रमाणीकरण
+  privacy_settings: गोपनीयता सेटिंग
+  account_settings: खाता सेटिंग
+  logout: लॉगआउट
+  sign_out: साइन आउट
+  delete_account: खाता मेटाव
+  save_changes: बदलाव बाचाव
+  cancel: बंद करा
+  empty: कोय डेटा बानुक आ
+  settings_edit_profile: प्रोफाइल बदला
+  settings_change_password: पासवर्ड बदला
+  settings_notifications: खबर
+  settings_about: बारे रे
+  male: कोड़ा
+  female: कुड़ी
+  other: आर
+  prefer_not_to_say: बाय उदुक मन
+common:
+  ok: ठीक आ
+  cancel: बंद करा
+  yes: हां
+  no: बाय
+  save: बाचाव
+  delete: मेटाव
+  edit: बदला
+  add: मेसा
+  search: सेंदरा
+  filter: छांटा
+  sort: क्रम करा
+  refresh: रिफ्रेश करा
+  loading: लोड होय आकाना...
+  error: भुल
+  success: सफल
+  warning: चेतावनी
+  info: जानकारी
+  close: बंद करा
+  back: पाछे
+  next: आगे
+  previous: पहिले
+  submit: जमा करा
+  retry: फिर कोसिस करा
+  skip: छोड़ा
+  continue_action: जारी राखा
+  finish: खतम करा
+  home: ओड़ाक
+  settings: सेटिंग
+  profile: प्रोफाइल
+  help: गोड़ो
+  about: बारे रे
+  feedback: फीडबैक
+  rate_us: रेट करा
+  share: हाटिंग करा
+  logout: लॉगआउट
+  login: लॉगिन
+  register: रजिस्टर करा
+  welcome: सुस्वागतम
+  goodbye: जोहार
+  thank_you: सरहाव
+  please_wait: दाया करे रुका...
+  no_internet: इंटरनेट बानुक आ
+  server_error: सर्वर रे भुल। फिर कोसिस करा।
+  something_went_wrong: किछु भुल होय गेया
+  try_again: फिर कोसिस करा
+  bottom_nav:
+    home: ओड़ाक
+    map: नक्शा
+    explore: घुमाक
+    dashboard: डैशबोर्ड
+    emergency: आपातकालीन
+    profile: प्रोफाइल
+    listing: लिस्टिंग
+    orders: ऑर्डर
+    marketplace: हाट
+    chat: गालमाराव
+
+
+# Additional translations for all screens
+destination:
+  about: बारे रे
+  opening_hours: खुलाक समय
+  open_24_7: 24/7 खुला आ
+  entry_fee: प्रवेश शुल्क
+  free_entry: मुफ्त प्रवेश
+  adult: बड़का
+  child: गिदरा
+  foreigner: विदेशी
+  id_required: पहचान पत्र लागाक
+  id_proof_required: पहचान प्रमाण लागाक
+  id_proof_note: प्रवेश लागिद सरकारी पहचान पत्र आना
+  location_details: ठाइं बारे रे
+  address: ठिकाना
+  coordinates: निर्देशांक
+  map: नक्शा
+  get_directions: रास्ता नेल
+  add_to_trip: घुमाक रे मेसा
+  reviews: समीक्षा
+  write_review: समीक्षा लिखा
+  your_rating: आम रेटिंग
+  review_placeholder: आम अनुभव उदुक...
+  submit_review: समीक्षा जमा करा
+  update_review: समीक्षा अपडेट करा
+  no_reviews: नितोक कोय समीक्षा बानुक आ
+  be_first_review: पहिला समीक्षा लिखा!
+  helpful: गोड़ोवाला
+  report: रिपोर्ट करा
+  edit_review: चेत रे आम समीक्षा बदला
+  select_rating: रेटिंग बाछाव
+  review_submitted: समीक्षा जमा होय गेया!
+  review_updated: समीक्षा अपडेट होय गेया!
+
+itinerary:
+  title: आम घुमाक योजना
+  add_activity: काम मेसा
+  edit_activity: काम बदला
+  delete_activity: काम मेटाव
+  day: दिन
+  morning: सेता
+  afternoon: तिकिन
+  evening: आयुब
+  night: नीदा
+  duration: समय
+  notes: नोट
+  save_itinerary: योजना बाचाव
+  share_itinerary: योजना हाटिंग करा
+  download_pdf: PDF डाउनलोड करा
+  add_to_calendar: कैलेंडर रे मेसा
+  opening_calendar: Google कैलेंडर खुलाक आकाना...
+  feature_coming_soon: सुविधा जालदी हिजुक आकाना
+
+stay_food:
+  title: थिराक आर जोम
+  hotels: होटल
+  restaurants: रेस्तरां
+  homestays: होमस्टे
+  resorts: रिसॉर्ट
+  no_items: किछु बाड़ बाय
+  book_now: नित बुक करा
+  view_details: विवरण नेल
+  price_per_night: नीदा रे
+  opening_booking: बुकिंग पेज खुलाक आकाना...
+
+marketplace:
+  title: झारखंड घुमाक हाट
+  handicrafts: हस्तशिल्प
+  souvenirs: यादगार
+  local_products: आपनार सामान
+  add_to_cart: कार्ट रे मेसा
+  cart_coming_soon: कार्ट जालदी हिजुक आकाना!
+  buy_now: नित किना
+  price: दाम
+
+chat:
+  title: AI गोड़ोवाला
+  type_message: संदेश लिखा...
+  send: पाठाव
+  view_fullscreen: पूरा स्क्रीन नेल आर बाचाव
+  clear_chat: चैट साफ करा
+  ai_thinking: AI सोचाक आकाना...
+
+bookmarks:
+  title: बुकमार्क आकाना घुमाक
+  remove_bookmark: बुकमार्क मेटाव?
+  remove_confirm: नोवा घुमाक बुकमार्क रेन मेटाव होय जाय।
+  remove: मेटाव
+  bookmark_removed: बुकमार्क मेटाव होय गेया
+
+dialogs:
+  exit_app: ऐप रेन बाहिर सेन?
+  exit_confirm: आम ऐप रेन बाहिर सेन मन आ?
+  select_language: रोड़ बाछाव
+  confirm: पक्का करा
+  are_you_sure: आम पक्का आ?
+
+weather:
+  current_temp: नितोक तापमान
+  feels_like: लागाक आकाना
+  humidity: नमी
+  wind_speed: हावा गति
+  weather_unavailable: मौसम डेटा बानुक आ
+
+errors:
+  load_failed: लोड बाय होय पारल
+  network_error: नेटवर्क भुल
+  try_again: फिर कोसिस करा
+  could_not_launch: खोला बाय होय पारल
+  error_launching: लिंक खोला रे भुल
+
+actions:
+  view: नेल
+  view_all: जोतो नेल
+  see_all: जोतो नेल
+  retry: फिर कोसिस करा
+  refresh: रिफ्रेश करा
+  share: हाटिंग करा
+  save: बाचाव
+  cancel: बंद करा
+  confirm: पक्का करा
+  done: होय गेया
+  apply: लागाव
+  clear: साफ करा
+
+  register: रजिस्टर करा
+  continue_btn: जारी राखा
+  next: आगे
+  previous: पहिले
+  get_started: सुरु करा
+  close: बंद करा
+  copy_details: विवरण कॉपी करा
+
+ai_planner:
+  title: AI घुमाक योजनाकार
+  describe_trip: आम मनपसंद घुमाक उदुक
+  trip_placeholder: "जेलेका, आइंज 3 दिन रे दाक झरना आर थान घुमाक मन..."
+  generate: घुमाक योजना बानाव
+  generating: आम ठीक घुमाक योजना बानाक आकाना...
+  regenerate: फिर बानाव
+  save_plan: योजना बाचाव
+  step_of: "चरण {current} रे {total}"
+  select_dates: आम घुमाक तारीख बाछाव
+  choose_interests: आम पसंद बाछाव
+  set_budget: आम बजट सेट करा आर नेल
+  select_travel_dates: आम घुमाक तारीख बाछाव
+  choose_when: बाछाव ओकते घुमाक मन
+  start_date: सुरु तारीख
+  end_date: खतम तारीख
+  select_start_date: सुरु तारीख बाछाव
+  select_end_date: खतम तारीख बाछाव
+  select_interests: आम पसंद बाछाव
+  select_multiple: बाछाव चिका करा मन (बाड़ती बाछाव)
+  set_your_budget: आम बजट सेट करा
+  enter_budget: घुमाक लागिद आम अंदाजा बजट टिकाक
+  budget_inr: बजट (INR)
+  enter_your_budget: आम बजट टिकाक
+  trip_summary: घुमाक सारांश
+  dates: तारीख
+  interests: पसंद
+  budget: बजट
+  add_to_calendar: कैलेंडर रे मेसा
+  calendar_success: घुमाक Google कैलेंडर रे मेसा होय गेया!
+  calendar_opened: Google कैलेंडर खुला होय गेया!
+  select_both_dates: बार तारीख बाछाव।
+  select_one_interest: कम रे कम मित पसंद बाछाव।
+  add_manually: Google कैलेंडर रे आपे मेसा
+  add_manually_desc: इवेंट आपे मेसा
+  open_calendar: Google कैलेंडर ऐप खोला नाहाक calendar.google.com रे सेन
+  click_create: नावा इवेंट बानाव लागिद "+" रे क्लिक करा
+  use_details: नोवा विवरण इस्तेमाल करा
+  event_copied: इवेंट विवरण कॉपी होय गेया!
+
+vendor:
+  enter_name: आम पूरा नुतुम टिकाक
+  enter_phone: आम फोन नंबर टिकाक
+  enter_email: आम ईमेल ठिकाना टिकाक
+  category_artisan: कारीगर
+  category_homestay: होमस्टे
+  category_food: जोम वाला
+  category_guide: संस्कृति गाइड
+
+onboarding:
+  your_interests: आम पसंद
+  what_do_you_love: आम चिका मन?
+  select_few_interests: आम अनुभव बढ़िया बानाव लागिद किछु पसंद बाछाव।
+  interest_nature: जंगल
+  interest_culture: संस्कृति
+  interest_adventure: रोमांच
+  interest_spiritual: आध्यात्मिक
+  interest_wildlife: बिर जानवार
+  interest_food: जोम
+  interest_history: इतिहास
+  interest_trekking: ट्रेकिंग
+  find_guides: माहिर गाइड सेंदरा
+  connect_guides: आम अनुभव लागिद सत्यापित आपनार गाइड संगे मेल।
+  stay_safe: सुरक्षित थिरा
+  safety_features: बिना चिंता घुमाक लागिद SOS आर सुरक्षा सुविधा।
+  discover_culture: संस्कृति सेंदरा
+  immerse_heritage: आदिवासी विरासत आर परब रे डूबा।
+
+guides:
+  find_guide: गाइड सेंदरा
+  no_guides_match: आम फ़िल्टर रेन कोय गाइड बाड़ बाय
+  per_hour: /घंटा
+  years_exp: सेरमा अनुभव
+  contact_guide: गाइड संगे संपर्क करा
+  filter_guides: गाइड फ़िल्टर करा
+  min_rating: कम रे कम रेटिंग
+  max_price: घंटा रे बाड़ती दाम
+  apply_filters: फ़िल्टर लागाव
+  about: बारे रे
+  certifications: प्रमाणपत्र
+  book_a_guide: गाइड बुक करा
+  select_date: तारीख बाछाव
+  select_time: समय बाछाव
+  no_date_selected: कोय तारीख बाछाव बाय
+  no_time_selected: कोय समय बाछाव बाय
+  duration_hours: समय (घंटा)
+  total_price: जोतो दाम
+  confirm_booking: बुकिंग पक्का करा
+  booking_confirmed: बुकिंग पक्का होय गेया!
+  booking_success: "{name} संगे आम बुकिंग पक्का होय गेया!"
+  confirmation_sent: आम ईमेल आर फोन रे पुष्टि हिजुक।
+
+category_grid:
+  all_destinations: जोतो ठाइं
+  food_cuisine: जोम आर व्यंजन
+  stays_hotels: थिराक आर होटल
+  no_destinations: कोय ठाइं बाड़ बाय
+  search_destinations: ठाइं सेंदरा...
+  destinations_found: "{count} ठाइं बाड़ आकाना"
+  no_results_for: '"{query}" लागिद किछु बाड़ बाय'
+  try_different: आर सेंदरा करा
+  error_prefix: "भुल:"
+
+interests_list:
+  adventure: रोमांच
+  cultural: सांस्कृतिक
+  nature_wildlife: जंगल आर बिर जानवार
+  historical: ऐतिहासिक
+  food_cuisine: जोम आर व्यंजन
+  beach_relaxation: समुद्र तीर आर आराम
+  mountain_trekking: बुरु ट्रेकिंग
+  spiritual: आध्यात्मिक
+  shopping: किना
+  nightlife: नाइटलाइफ
+  photography: फोटोग्राफी
+  architecture: वास्तुकला

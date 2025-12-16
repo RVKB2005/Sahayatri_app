@@ -1,0 +1,479 @@
+# Nagpuri (नागपुरी / Sadri) - Jharkhand Regional Language
+login:
+  title: लॉगिन
+  mobile: मोबाइल नंबर डालो
+  email: ई-मेल पता
+  password: पासवर्ड
+  forgot_password: पासवर्ड भुला गेलो ?
+  login_button: लॉगिन
+  signup_prompt: तोर खाता नइखे?
+  signup_cta: साइन अप करो
+  role_prompt: आगे बढ़े खातिर अपन काम चुनो
+  tourist: घुमनिहार
+  vendor: बेपारी
+  welcome_header: स्वागत हे...
+  dept_header: झारखंड पर्यटन विभाग
+  language: भाषा
+  enter_credentials: "मेहरबानी कर के अपन ईमेल आ पासवर्ड डालो"
+  login_error: "लॉगिन में गड़बड़ी हो गेल"
+  invalid_credentials: "गलत ईमेल या पासवर्ड"
+  too_many_attempts: "बहुत बार कोशिश हो गेल। बाद में फिर कोशिश करो"
+home:
+  welcome: सहयात्री में तोर स्वागत हे
+  greeting: सहयात्री
+  guest: पाहुन
+  explore_title: झारखंड घुमो
+  explore_subtitle: AI-संचालित डिजिटल पर्यटन
+  explore_cta: अभी घुमो
+  current_temp: अभी के तापमान
+  aqi: हवा गुणवत्ता
+  destinations: जगह सब
+  see_all: सब देखो
+  category_nature: प्रकृति
+  category_cultural: संस्कृति
+  category_adventure: रोमांच
+  category_food: खाना-पीना
+  arvr_title: "AR/VR अनुभव\nवर्चुअल झारखंड में आओ"
+  arvr_cta: 360° देखो
+  upcoming_events: आवे वाला कार्यक्रम
+  sos: SOS
+map:
+  title: सहयात्री नक्शा
+  search_hint: जगह खोजो...
+  error_location_denied: जगह नइ मिलल
+  tooltip_current_location: अभी के जगह पर जाओ
+explore:
+  appbar_title: झारखंड घुमो
+  search_hint: जगह खोजो
+  popular: मशहूर जगह
+  quick_links: जल्दी लिंक
+  quick_map: नक्शा
+  quick_hotels: होटल
+  quick_transport: यातायात
+  quick_events: कार्यक्रम
+  quick_services: सेवा
+  quick_saved: बचाइल
+  categories: श्रेणी
+  category_all: सब
+  category_temples: मंदिर
+  category_waterfalls: झरना
+  category_hills: पहाड़
+  category_wildlife: जंगली जानवर
+  category_museums: संग्रहालय
+  no_results: कोई जगह नइ मिलल
+  try_different: दोसर खोज करो
+  recommended: सिफारिश कइल
+  card_betla_sub: बाघ आ जंगली जानवर खातिर मशहूर राष्ट्रीय उद्यान
+  card_rajrappa_sub: दामोदर नदी के किनारे पुरान शक्ति पीठ
+dashboard:
+  title: डैशबोर्ड
+  welcome_back: फिर से स्वागत हे
+  profile_completion: प्रोफाइल पूरा
+  complete_profile: बढ़िया सिफारिश खातिर प्रोफाइल पूरा करो
+  edit_profile: प्रोफाइल बदलो
+  stats: आंकड़ा
+  total_listings: कुल लिस्टिंग
+  total_sales: कुल बिक्री
+  active_listings: चालू लिस्टिंग
+  pending_orders: बाकी ऑर्डर
+  average_rating: औसत रेटिंग
+  active_bookings: चालू बुकिंग
+  monthly_revenue: महीना के कमाई
+  revenue_this_month: एह महीना के कमाई
+  last_updated: आखिरी अपडेट
+  performance: प्रदर्शन
+  view_analytics: एनालिटिक्स देखो
+  order_completion_rate: ऑर्डर पूरा होवे के दर
+  week_1: हफ्ता 1
+  week_2: हफ्ता 2
+  week_3: हफ्ता 3
+  week_4: हफ्ता 4
+  quick_actions: जल्दी काम
+  add_listing: लिस्टिंग जोड़ो
+  manage_bookings: बुकिंग संभालो
+  promote_business: बेपार बढ़ाओ
+  view_reviews: समीक्षा देखो
+  recent_activity: हाल के गतिविधि
+  recent_bookings: हाल के बुकिंग
+  recent_reviews: हाल के समीक्षा
+  no_recent_activity: कोई हाल के गतिविधि नइखे
+  notifications: खबर
+  view_all: सब देखो
+  mark_all_read: सब पढ़ल मार्क करो
+  no_notifications: कोई नया खबर नइखे
+emergency:
+  title: आपातकालीन सेवा
+  subtitle: मुसीबत में जल्दी मदद लो
+  header: आपातकालीन सेवा
+  subheader: मुसीबत में जल्दी मदद लो
+  call_services: आपातकालीन सेवा के फोन करो
+  notify_contacts: आपातकालीन संपर्क के बताओ
+  contacts_header: आपातकालीन संपर्क
+  police: पुलिस
+  medical: डॉक्टर
+  fire_department: आग बुझावे वाला विभाग
+  ambulance_services: एम्बुलेंस सेवा
+  disaster_management: आपदा प्रबंधन
+  ambulance: एम्बुलेंस
+  fire: फायर ब्रिगेड
+  hospital: अस्पताल
+  tourist_police: घुमनिहार पुलिस
+  helpline: हेल्पलाइन
+  women_helpline: महिला हेल्पलाइन
+  child_helpline: बच्चा हेल्पलाइन
+  disaster: आपदा प्रबंधन
+  emergency_contacts: आपातकालीन संपर्क
+  tourist_helpline: घुमनिहार हेल्पलाइन
+  personal_contacts: अपन संपर्क
+  call_now: अभी फोन करो
+  important_note: जरूरी बात
+  emergency_note: मुसीबत में तुरंत मदद खातिर 112 डायल करो
+profile:
+  title: प्रोफाइल
+  edit_profile: प्रोफाइल बदलो
+  personal_info: अपन जानकारी
+  full_name: पूरा नाम
+  email: ईमेल
+  phone: फोन
+  date_of_birth: जनम तारीख
+  gender: लिंग
+  nationality: राष्ट्रीयता
+  address: पता
+  account: खाता
+  country: देश
+  joined: जुड़ल
+  preferences: पसंद
+  language: भाषा
+  currency: पइसा
+  notifications: खबर
+  email_notifications: ईमेल खबर
+  push_notifications: पुश खबर
+  security: सुरक्षा
+  change_password: पासवर्ड बदलो
+  two_factor_auth: दो-कारक प्रमाणीकरण
+  privacy_settings: गोपनीयता सेटिंग
+  account_settings: खाता सेटिंग
+  logout: लॉगआउट
+  sign_out: साइन आउट
+  delete_account: खाता हटाओ
+  save_changes: बदलाव बचाओ
+  cancel: रद्द करो
+  empty: कोई डेटा नइखे
+  settings_edit_profile: प्रोफाइल बदलो
+  settings_change_password: पासवर्ड बदलो
+  settings_notifications: खबर
+  settings_about: बारे में
+  male: मरद
+  female: मेहरारू
+  other: अन्य
+  prefer_not_to_say: नइ बताना चाहो
+common:
+  ok: ठीक हे
+  cancel: रद्द करो
+  yes: हां
+  no: नइ
+  save: बचाओ
+  delete: हटाओ
+  edit: बदलो
+  add: जोड़ो
+  search: खोजो
+  filter: छांटो
+  sort: क्रम करो
+  refresh: रिफ्रेश करो
+  loading: लोड हो रहल हे...
+  error: गड़बड़ी
+  success: सफल
+  warning: चेतावनी
+  info: जानकारी
+  close: बंद करो
+  back: पीछे
+  next: आगे
+  previous: पहिले
+  submit: जमा करो
+  retry: फिर कोशिश करो
+  skip: छोड़ो
+  continue_action: जारी रखो
+  finish: खतम करो
+  home: घर
+  settings: सेटिंग
+  profile: प्रोफाइल
+  help: मदद
+  about: बारे में
+  feedback: फीडबैक
+  rate_us: रेट करो
+  share: बांटो
+  logout: लॉगआउट
+  login: लॉगिन
+  register: रजिस्टर करो
+  welcome: स्वागत हे
+  goodbye: जोहार
+  thank_you: धन्यवाद
+  please_wait: मेहरबानी कर के रुको...
+  no_internet: इंटरनेट नइखे
+  server_error: सर्वर में गड़बड़ी। फिर कोशिश करो।
+  something_went_wrong: कुछ गड़बड़ हो गेल
+  try_again: फिर कोशिश करो
+  bottom_nav:
+    home: घर
+    map: नक्शा
+    explore: घुमो
+    dashboard: डैशबोर्ड
+    emergency: आपातकालीन
+    profile: प्रोफाइल
+    listing: लिस्टिंग
+    orders: ऑर्डर
+    marketplace: बाजार
+    chat: बात-चीत
+
+
+# Additional translations for all screens
+destination:
+  about: बारे में
+  opening_hours: खुले के समय
+  open_24_7: 24/7 खुला हे
+  entry_fee: प्रवेश शुल्क
+  free_entry: मुफ्त प्रवेश
+  adult: बड़का
+  child: छोटका
+  foreigner: विदेशी
+  id_required: पहचान पत्र चाही
+  id_proof_required: पहचान प्रमाण चाही
+  id_proof_note: प्रवेश खातिर सरकारी पहचान पत्र लेके आओ
+  location_details: जगह के बारे में
+  address: पता
+  coordinates: निर्देशांक
+  map: नक्शा
+  get_directions: रास्ता देखो
+  add_to_trip: यात्रा में जोड़ो
+  reviews: समीक्षा
+  write_review: समीक्षा लिखो
+  your_rating: तोर रेटिंग
+  review_placeholder: अपन अनुभव बताओ...
+  submit_review: समीक्षा जमा करो
+  update_review: समीक्षा अपडेट करो
+  no_reviews: अभी तक कोई समीक्षा नइखे
+  be_first_review: पहिला समीक्षा लिखो!
+  helpful: मददगार
+  report: रिपोर्ट करो
+  edit_review: ऊपर अपन समीक्षा बदलो
+  select_rating: रेटिंग चुनो
+  review_submitted: समीक्षा जमा हो गेल!
+  review_updated: समीक्षा अपडेट हो गेल!
+
+itinerary:
+  title: तोर यात्रा योजना
+  add_activity: काम जोड़ो
+  edit_activity: काम बदलो
+  delete_activity: काम हटाओ
+  day: दिन
+  morning: बिहान
+  afternoon: दोपहर
+  evening: सांझ
+  night: रात
+  duration: समय
+  notes: नोट
+  save_itinerary: योजना बचाओ
+  share_itinerary: योजना बांटो
+  download_pdf: PDF डाउनलोड करो
+  add_to_calendar: कैलेंडर में जोड़ो
+  opening_calendar: Google कैलेंडर खुल रहल हे...
+  feature_coming_soon: सुविधा जल्दी आवे वाला हे
+
+stay_food:
+  title: रहना आ खाना
+  hotels: होटल
+  restaurants: रेस्तरां
+  homestays: होमस्टे
+  resorts: रिसॉर्ट
+  no_items: कुछ नइ मिलल
+  book_now: अभी बुक करो
+  view_details: विवरण देखो
+  price_per_night: प्रति रात
+  opening_booking: बुकिंग पेज खुल रहल हे...
+
+marketplace:
+  title: झारखंड पर्यटन बाजार
+  handicrafts: हस्तशिल्प
+  souvenirs: यादगार
+  local_products: स्थानीय सामान
+  add_to_cart: कार्ट में जोड़ो
+  cart_coming_soon: कार्ट जल्दी आवे वाला हे!
+  buy_now: अभी खरीदो
+  price: दाम
+
+chat:
+  title: AI सहायक
+  type_message: संदेश लिखो...
+  send: भेजो
+  view_fullscreen: पूरा स्क्रीन देखो आ बचाओ
+  clear_chat: चैट साफ करो
+  ai_thinking: AI सोच रहल हे...
+
+bookmarks:
+  title: बुकमार्क कइल यात्रा
+  remove_bookmark: बुकमार्क हटाओ?
+  remove_confirm: ई यात्रा बुकमार्क से हट जाई।
+  remove: हटाओ
+  bookmark_removed: बुकमार्क हट गेल
+
+dialogs:
+  exit_app: ऐप से बाहर निकलो?
+  exit_confirm: का तू ऐप से बाहर निकलना चाहो हे?
+  select_language: भाषा चुनो
+  confirm: पक्का करो
+  are_you_sure: का तू पक्का हे?
+
+weather:
+  current_temp: अभी के तापमान
+  feels_like: लागे हे
+  humidity: नमी
+  wind_speed: हवा के गति
+  weather_unavailable: मौसम डेटा नइखे
+
+errors:
+  load_failed: लोड नइ हो पाइल
+  network_error: नेटवर्क गड़बड़ी
+  try_again: फिर कोशिश करो
+  could_not_launch: खोल नइ पाइल
+  error_launching: लिंक खोले में गड़बड़ी
+
+actions:
+  view: देखो
+  view_all: सब देखो
+  see_all: सब देखो
+  retry: फिर कोशिश करो
+  refresh: रिफ्रेश करो
+  share: बांटो
+  save: बचाओ
+  cancel: रद्द करो
+  confirm: पक्का करो
+  done: हो गेल
+  apply: लागू करो
+  clear: साफ करो
+
+  register: रजिस्टर करो
+  continue_btn: जारी रखो
+  next: आगे
+  previous: पहिले
+  get_started: शुरू करो
+  close: बंद करो
+  copy_details: विवरण कॉपी करो
+
+ai_planner:
+  title: AI यात्रा योजनाकार
+  describe_trip: अपन मनपसंद यात्रा बताओ
+  trip_placeholder: "जइसे, हम 3 दिन में झरना आ मंदिर घुमना चाहो हे..."
+  generate: यात्रा योजना बनाओ
+  generating: तोर सही यात्रा योजना बन रहल हे...
+  regenerate: फिर से बनाओ
+  save_plan: योजना बचाओ
+  step_of: "चरण {current} के {total}"
+  select_dates: अपन यात्रा तारीख चुनो
+  choose_interests: अपन रुचि चुनो
+  set_budget: अपन बजट सेट करो आ देखो
+  select_travel_dates: अपन यात्रा तारीख चुनो
+  choose_when: चुनो कब यात्रा करना चाहो हे
+  start_date: शुरू तारीख
+  end_date: खत्म तारीख
+  select_start_date: शुरू तारीख चुनो
+  select_end_date: खत्म तारीख चुनो
+  select_interests: अपन रुचि चुनो
+  select_multiple: चुनो का करना पसंद हे (बहुत चुनो)
+  set_your_budget: अपन बजट सेट करो
+  enter_budget: यात्रा खातिर अपन अंदाजा बजट डालो
+  budget_inr: बजट (INR)
+  enter_your_budget: अपन बजट डालो
+  trip_summary: यात्रा सारांश
+  dates: तारीख
+  interests: रुचि
+  budget: बजट
+  add_to_calendar: कैलेंडर में जोड़ो
+  calendar_success: यात्रा Google कैलेंडर में जुड़ गेल!
+  calendar_opened: Google कैलेंडर खुल गेल!
+  select_both_dates: दोनों तारीख चुनो।
+  select_one_interest: कम से कम एक रुचि चुनो।
+
+  add_manually: Google कैलेंडर में खुद जोड़ो
+  add_manually_desc: इवेंट खुद जोड़ो
+  open_calendar: Google कैलेंडर ऐप खोलो या calendar.google.com पर जाओ
+  click_create: नया इवेंट बनावे खातिर "+" पर क्लिक करो
+  use_details: ई विवरण इस्तेमाल करो
+  event_copied: इवेंट विवरण कॉपी हो गेल!
+
+vendor:
+  enter_name: अपन पूरा नाम डालो
+  enter_phone: अपन फोन नंबर डालो
+  enter_email: अपन ईमेल पता डालो
+  category_artisan: कारीगर
+  category_homestay: होमस्टे
+  category_food: खाना वाला
+  category_guide: संस्कृति गाइड
+
+onboarding:
+  your_interests: तोर रुचि
+  what_do_you_love: तोके का पसंद हे?
+  select_few_interests: अपन अनुभव बढ़िया बनावे खातिर कुछ रुचि चुनो।
+  interest_nature: प्रकृति
+  interest_culture: संस्कृति
+  interest_adventure: रोमांच
+  interest_spiritual: आध्यात्मिक
+  interest_wildlife: जंगली जानवर
+  interest_food: खाना
+  interest_history: इतिहास
+  interest_trekking: ट्रेकिंग
+  find_guides: माहिर गाइड खोजो
+  connect_guides: अपन अनुभव खातिर सत्यापित स्थानीय गाइड से जुड़ो।
+  stay_safe: सुरक्षित रहो
+  safety_features: बिना चिंता यात्रा खातिर SOS आ सुरक्षा सुविधा।
+  discover_culture: संस्कृति खोजो
+  immerse_heritage: आदिवासी विरासत आ त्योहार में डूबो।
+
+guides:
+  find_guide: गाइड खोजो
+  no_guides_match: तोर फ़िल्टर से कोई गाइड नइ मिलल
+  per_hour: /घंटा
+  years_exp: साल अनुभव
+  contact_guide: गाइड से संपर्क करो
+  filter_guides: गाइड फ़िल्टर करो
+  min_rating: कम से कम रेटिंग
+  max_price: प्रति घंटा ज्यादा दाम
+  apply_filters: फ़िल्टर लागू करो
+  about: बारे में
+  certifications: प्रमाणपत्र
+  book_a_guide: गाइड बुक करो
+  select_date: तारीख चुनो
+  select_time: समय चुनो
+
+  no_date_selected: कोई तारीख नइ चुनल
+  no_time_selected: कोई समय नइ चुनल
+  duration_hours: समय (घंटा)
+  total_price: कुल दाम
+  confirm_booking: बुकिंग पक्का करो
+  booking_confirmed: बुकिंग पक्का हो गेल!
+  booking_success: "{name} के साथ तोर बुकिंग पक्का हो गेल!"
+  confirmation_sent: तोके अपन ईमेल आ फोन पर पुष्टि मिली।
+
+category_grid:
+  all_destinations: सब जगह
+  food_cuisine: खाना आ व्यंजन
+  stays_hotels: रहना आ होटल
+  no_destinations: कोई जगह नइ मिलल
+  search_destinations: जगह खोजो...
+  destinations_found: "{count} जगह मिलल"
+  no_results_for: '"{query}" खातिर कुछ नइ मिलल'
+  try_different: दोसर खोज करो
+  error_prefix: "गड़बड़ी:"
+
+interests_list:
+  adventure: रोमांच
+  cultural: सांस्कृतिक
+  nature_wildlife: प्रकृति आ जंगली जानवर
+  historical: ऐतिहासिक
+  food_cuisine: खाना आ व्यंजन
+  beach_relaxation: समुद्र तट आ आराम
+  mountain_trekking: पहाड़ ट्रेकिंग
+  spiritual: आध्यात्मिक
+  shopping: खरीदारी
+  nightlife: नाइटलाइफ
+  photography: फोटोग्राफी
+  architecture: वास्तुकला
